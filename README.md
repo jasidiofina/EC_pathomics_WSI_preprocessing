@@ -6,7 +6,7 @@ This repository provides materials directly related to WSI preprocessing, tile e
 
 This repository currently includes:
 
-- Python scripts used for WSI preprocessing and tile extraction.
+- Jupyter notebooks containing Python code for WSI preprocessing, tile extraction, and ResNet-50 feature extraction.
 - CellularityScorer-related code resources.
 - Sample lists used in the WSI/pathology-feature analysis.
 - Tile-coordinate or tile-selection output files.
